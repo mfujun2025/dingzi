@@ -275,6 +275,33 @@ ARTICLES = [
             "张雅东等. \"国产细纱长车实现高速生产的技术探讨和实践.\" 中国纱线网, 2017, https://www.chinayarn.com/news/show-6267.html.",
         ],
     },
+    {
+        "slug": "jijie-baoyang-dingzi-qingxi-jiayouji-quannian",
+        "title": "锭子清洗加油机季节保养怎么做？冬 9 天夏 7 天补油周期、温差油品粘度与全年保养日历全方案",
+        "desc": "时间维度视角：拆解冬9天夏7天补油口径背后的温差—粘度—污染机制，给出夏季防堵、冬季防滞后的设备动作、换季两周清单与全年保养日历示例框架（非定额）。",
+        "h2": ["引言：同一瓶油，为什么冬天9天夏天7天", "一、先把边界划清：季节保养管的是周期浮动", "二、冬9夏7从哪来：一条被忽略的季节变量", "三、温差如何改变油品：粘度、油膜与动力消耗", "四、夏季周期为什么更短：高温氧化+飞花侵入双通道", "五、冬季低温作业：启动阻力、粘度上升与油位风险", "六、换季过渡保养：春夏交替与秋冬交替各做什么", "七、全年保养日历：把四季变量落到月份上", "八、锭子清洗加油机在四季中的作业安排调整", "九、常见问题解答（6 问）", "十、结语：把季节变量写进保养制度"],
+        "body": [
+            "同一个锭子、同一瓶锭子油，为什么行业公开资料写冬天9天补油、夏天7天补油？这不是硬性标准，而是对1.7万转/分钟以下普通锭子+合格锭子油的经验口径，两天之差来自温度沿粘度—油膜—污染—补油节奏的传导。本文把季节作为独立变量，先划边界再拆机制，最后给出全年日历与FAQ。",
+            "季节保养只回答一个问题：同一个周期为什么冬夏要浮动、浮动时锭子清洗加油机该做什么动作。静态选油、周期执行、寿命账、长车组织四篇各有分工，本文只取时间纵深一条线，相邻处以描述性锚文本回链，不整段重述。",
+            "公开资料的补油周期分四档：普通锭子冬9夏7、D1系列历史口径6~8天、企业实际10~20天、懒汉锭子三个月——每档都绑定锭型与油品条件，冬夏分列本身即承认季节是有效变量。文末署名为论坛网友，宜理解为经验口径而非国家标准。",
+            "从通用润滑原理看，温度升高粘度下降、油膜变薄，温度过低粘度上升、进油不及时；粘度指数与倾点解释同一瓶油跨季表现不同。厂商公开资料给出40℃粘度9.0~12.0 cSt、粘度指数≥95等，口径不一，以本厂实测为准。冬夏对照表供理解方向，非定额。",
+            "夏季周期更短有两条通道：高温氧化使酸值上升、胶质油泥与粘度两极变化；飞花侵入沿锭盘负压与落纱拔锭进入。补油可缓解上轴承缺油但不能替代油质检测，通用故障排查另文详述。",
+            "冬季常见声音沉闷、阻力增大、供油滞后；从通用原理看有物理解释，但需本厂工况验证。开机前检查油温油流、枪管定量、压力与保险阀、油位抽查。厂商下限（尖底≥60mm、平底≥50mm）仅作参照，以实测和主机厂要求为准。",
+            "换季不是换牌号：先核对本厂空调工艺记录与主机厂要求，再看油样，最后由工艺部门决定。两周过渡清单分春夏/秋冬两向，收紧补油、加密抽查、清滤芯脏油箱、记录基线，均为示例框架。",
+            "全年日历以本厂温湿度记录、锭速台账、油品检测为基线，四季围绕补油、清洗换油、油位抽查、滤芯维护四条线排列。表4为示例框架、非行业定额、不构成效率或寿命承诺，输入参数按本厂条件替换。",
+            "设备侧三句话：夏季防堵（脏油箱、滤芯、调压阀弹簧飞花），冬季防滞后（油温、枪管定量、压力与保险阀），全年做台账。本站公开参数16L/16L、0.3~0.4MPa、60±2mm、370W仅作设备端核对，不构成保养定额。",
+            "六问FAQ：冬9夏7是补油还是换油、夏天是否换高牌号、有恒温空调是否仍调整、冬季异响是否油太稠、换季是否全换油、AU521F冬夏各注意什么。",
+            "周期是变量不是常数、机制在粘度与污染、设备动作随季节调整。先把本厂温湿度—补油周期对照表建起来，需要资料或咨询设备配置来信548827878@qq.com。",
+        ],
+        "refs": [
+            "中国纺织报. \"如何延长锭子的寿命.\" ctn1986.com, https://www.ctn1986.com/index.php?c=content&a=show&id=11480.",
+            "中国棉纺织行业协会. \"如何排除纺纱机锭子常见问题.\" ccta.org.cn, 2018, http://ccta.org.cn/pprc/jnpx/201806/t20180614_3726233.html.",
+            "科普中国. \"润滑油的氧化和危害以及抗氧化性能检测方法（旋转氧弹）.\" kepuchina.cn, https://www.kepuchina.cn/article/articleinfo?business_type=100&ar_id=81916.",
+            "中国润滑油信息网. \"润滑与轴承寿命的关系浅析.\" chinalubricant.com, http://www.chinalubricant.com/news/show-95582.html.",
+            "BG Petrochem. \"Spindle Oil.\" bgpetrochem.com, https://bgpetrochem.com/zh/products/spindle-oil.",
+            "r528.com. \"AU521F 型锭子清洗加油机产品页.\" r528.com, https://r528.com/product.html.",
+        ],
+    },
 ]
 
 def article_html(a, index, total):
@@ -390,7 +417,7 @@ def article_html(a, index, total):
            prev_html=prev_html, next_html=next_html, related_html=related_html)
 
 # 手工丰富版文章（含 FAQ/HowTo JSON-LD、参数表、MLA 引用等），脚本跳过不重新生成
-RICH_SLUGS = {"jinshaji-jingzi-qinxi-baoyang-quanliucheng", "au521f-dingzi-qingxi-jiayouji-shiyong-fangfa", "dingzi-qingxi-jiayouji-jiage-chengben", "dingzi-qingxi-jiayouji-leixing-duibi", "zangyou-mosun-dingzi-shouming", "jiti-changche-dingzi-qingxi-jiayouji-zuoye-peizhi"}
+RICH_SLUGS = {"jinshaji-jingzi-qinxi-baoyang-quanliucheng", "au521f-dingzi-qingxi-jiayouji-shiyong-fangfa", "dingzi-qingxi-jiayouji-jiage-chengben", "dingzi-qingxi-jiayouji-leixing-duibi", "zangyou-mosun-dingzi-shouming", "jiti-changche-dingzi-qingxi-jiayouji-zuoye-peizhi", "jijie-baoyang-dingzi-qingxi-jiayouji-quannian"}
 for i, a in enumerate(ARTICLES):
     if a["slug"] in RICH_SLUGS:
         print("skipped (rich version):", a["slug"])
