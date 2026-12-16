@@ -302,6 +302,43 @@ ARTICLES = [
             "r528.com. \"AU521F 型锭子清洗加油机产品页.\" r528.com, https://r528.com/product.html.",
         ],
     },
+    {
+        "slug": "chaoshengbo-jixie-qingxi-jishu-luxian-duibi",
+        "title": "超声波清洗 vs 机械清洗：锭子清洗两条技术路线的原理、适用场景与选型对比全解",
+        "desc": "从空化效应与压力油冲洗两条路线，对比超声波清洗与机械清洗的原理、拆件离线槽洗与在车逐锭洗加一体的作业形态差异，附七维对照表与五类场景选型顺序。",
+        "h2": [
+            "引言：超声波与机械清洗不是胜负题，而是两条作业形态不同的技术路线",
+            "一、先把边界划清：本文比的是技术路线，不是机器型号",
+            "二、超声波清洗路线：空化效应到底在洗什么",
+            "三、机械清洗路线：压力油冲洗 + 抽吸回收 + 到位回油",
+            "四、一张表看清两条路线：七个维度的正面对照",
+            "五、超声波清洗的适用边界：哪些场景它确实更强",
+            "六、超声波清洗的局限：四个不能忽略的物理约束",
+            "七、为什么纺纱车间在线逐锭更适合机械路线",
+            "八、分场景选型：五类典型车间怎么定路线",
+            "九、结语：按工艺链条选路线，不按名词选设备",
+        ],
+        "body": [
+            "公开资料显示超声波可用于纺织锭子除油去污，厂商也有锭子、钢筘专用清洗机；差别不在能不能洗，而在拆件离线批量槽洗与在车逐锭洗加一体的作业形态。选哪条路线取决于锭子在哪里洗、洗完是否立刻加油。",
+            "路线之争与机型之争是两个层级：负压式、双泵双枪、充电式是机械路线内部的机型对比；本篇只处理声能路线与机械油路路线的原理层对照，重叠处以描述性锚文本回链，不整段重述。",
+            "超声波清洗靠空化作用、加速度作用及直进流作用使污层分散、乳化、剥离；对复杂结构与盲孔有公开资料支撑的优势区间，但厂商口径不一、以实测为准。",
+            "机械路线有公开出处，百度百科词条明确写机械原理；洗与加共用一条油路，抽旧油、压力油冲洗、到位回油定量加油，判断清洗完成的是回油状态而非预设时间。",
+            "七维对照表从作用机理、工件形态、是否拆锭、加油环节、清洗介质、批量节拍、主要局限逐项摆平；表注标明定性对照、非效率洁净度实测排名。",
+            "公开资料明确列出超声波可用于纺织锭子除油去污，厂商专用机确实存在；复杂结构死角清洗是其公认优势区，但需限定到试洗验证。",
+            "四个物理约束：空化腐蚀、声影与高频衰减、盲孔困气、高粘度介质难去除，多为厂商或商家公开口径，以试洗与本厂工艺为准，不作行业定论。",
+            "定高定量加油、加油前校正、逐锭切忌漏加是工艺要求；权威媒体推荐冲洗抽吸、反对倾倒式残留。拆件精洗与在车清洗换油各有位置，不是替代关系。",
+            "五类典型场景：细纱在线保养走机械路线、保全室拆锭精洗适合超声波槽洗、喷丝板钢筘对口超声波、新锭磨合期三次换油按在车工艺、特平大修两条路线分工。",
+            "按工艺链条选路线，不按名词选设备：先在纸上答清在哪洗、洗后是否立刻加油两个问题，再看设备参数。需要资料或咨询配置可发邮件至 548827878@qq.com。",
+        ],
+        "refs": [
+            "科普中国. \"超声波可以清洁眼镜，背后的原理你知道么？\" kepuchina.cn, https://kepuchina.cn/wiki/faq/201910/t20191024_1136898.shtml.",
+            "百度百科. \"超声波清洗.\" baike.baidu.com, https://baike.baidu.com/view/3841198.htm.",
+            "百度百科. \"锭子清洗加油机.\" baike.baidu.com, https://baike.baidu.com/view/5908007.htm.",
+            "中国纺织报. \"如何延长纺锭轴承的寿命？\" ctn1986.com, https://www.ctn1986.com/index.php?c=content&a=show&id=52925.",
+            "纺机网（来源：纺机商城）. \"锭子的16种不规范操作.\" ttmn.com, http://www.ttmn.com/news/details/990202.",
+            "r528.com. \"AU521F 型锭子清洗加油机产品页.\" r528.com, https://r528.com/product.html.",
+        ],
+    },
 ]
 
 def article_html(a, index, total):
@@ -417,7 +454,7 @@ def article_html(a, index, total):
            prev_html=prev_html, next_html=next_html, related_html=related_html)
 
 # 手工丰富版文章（含 FAQ/HowTo JSON-LD、参数表、MLA 引用等），脚本跳过不重新生成
-RICH_SLUGS = {"jinshaji-jingzi-qinxi-baoyang-quanliucheng", "au521f-dingzi-qingxi-jiayouji-shiyong-fangfa", "dingzi-qingxi-jiayouji-jiage-chengben", "dingzi-qingxi-jiayouji-leixing-duibi", "zangyou-mosun-dingzi-shouming", "jiti-changche-dingzi-qingxi-jiayouji-zuoye-peizhi", "jijie-baoyang-dingzi-qingxi-jiayouji-quannian"}
+RICH_SLUGS = {"jinshaji-jingzi-qinxi-baoyang-quanliucheng", "au521f-dingzi-qingxi-jiayouji-shiyong-fangfa", "dingzi-qingxi-jiayouji-jiage-chengben", "dingzi-qingxi-jiayouji-leixing-duibi", "zangyou-mosun-dingzi-shouming", "jiti-changche-dingzi-qingxi-jiayouji-zuoye-peizhi", "jijie-baoyang-dingzi-qingxi-jiayouji-quannian", "chaoshengbo-jixie-qingxi-jishu-luxian-duibi"}
 for i, a in enumerate(ARTICLES):
     if a["slug"] in RICH_SLUGS:
         print("skipped (rich version):", a["slug"])
