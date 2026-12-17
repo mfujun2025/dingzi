@@ -339,6 +339,47 @@ ARTICLES = [
             "r528.com. \"AU521F 型锭子清洗加油机产品页.\" r528.com, https://r528.com/product.html.",
         ],
     },
+    {
+        "slug": "youwusha-dingzi-qingxi-jiayouji-zhiliang-kongzhi",
+        "title": "油污纱与布面油渍怎么防止？从锭子清洗加油机换油操作追溯到成纱质量管控闭环全解（2026版·含FAQ）",
+        "desc": "质量视角：从布面油渍客诉倒推，拆油污纱三特点、渗油/甩油/飞油雾三类机制、换油后规范动作与检出追溯闭环，附四张对照表。",
+        "h2": [
+            "引言：一块布面油渍，为什么最后查到换油那一步",
+            "一、从质量结果倒推：油污纱是结果不是原因",
+            "二、先认清油污纱：三个特点与易混淆对象",
+            "三、污染源分级：先画油从哪来的地图",
+            "四、渗油、甩油、飞油雾：三类油污染机制",
+            "五、换油操作本身也会制造油污纱：两个反例",
+            "六、换油后防油污纱规范动作：让作业不留后患",
+            "七、检出：油污纱怎么被看见",
+            "八、闭环：把油污纱挡在出厂前",
+            "九、常见问题 FAQ",
+            "十、结语：把有没有油污纱当成换油质量的验收指标",
+        ],
+        "body": [
+            "布面油渍和油污纱反复出现，问题常常不在纱线本身，而在换油那一步留下的飞油与溅油。华东一家纱厂的质量主管追了两天气客诉，最后定位到一组锭子换油后钢领板没升到最高位、龙筋上的溅油没揩清，开车时雾状飞油飘到邻锭，把整段纱污染了。防止油污纱靠的不是多揩几遍，而是一条从质量结果倒推到换油操作的闭环（场景化示例，非特定企业实录）。",
+            "把油污纱当成结果而不是原因，是排查的第一步：先固定质量结果发生的范围（哪一批、哪个班次、哪几锭），再回推这段时间内哪些环节引入了油。中国纺织报《如何排除锭子常见问题?》指出，锭子状态的好坏与纱线质量、功率消耗、环境噪声等密切相关，并要求锭脚漏油、渗油现象应及时发现并处理以防止污纱。换油、加油、揩车这些动作恰好都发生在纱形成之前，因此锭子清洗加油机的作业也应纳入质量链条。",
+            "油污纱有三个特点：瞬时污染、筒子表面不明显、转移扩散（某纺机厂商经验框架，非国家标准，以本厂记录为准）。这三个特点解释了为什么油污纱难查——发现脏点的位置和真正出问题的锭位可能不是同一个。布面脏点也不都是油污纱，煤灰纱、油经成因不同，现场应先用目视退绕、白纸压印确认是不是油，再谈油从哪来。",
+            "污染源按风险分为高、中、低三级：高风险为锭子轴承渗油、润滑点注油过量、传动箱密封不良；中风险为锭带、导纱件积垢与手套工具；低风险为地面油渍与抹布（厂商经验框架，非国标）。高风险项几乎都和油量与密封有关，而这正是换油作业直接触动的变量。",
+            "油跑到纱上主要有三条路径：渗油（锭脚密封不良，油缓慢渗出，锭座螺母力矩应不大于80N·m）、甩油（注油过量被高速离心甩出）、飞油雾（换油后直接开车，油雾随气流影响邻台）。三者常叠加，实际油污纱多为复合成因。",
+            "换油作业本身也会制造油污纱：锭子拔出后倒置斜放，油倒流积聚锭盘孔，开车形成飞油；用滑石粉吸溢油等于往油里加研磨剂。两个反例出自行业流传的《16种不规范操作》（纺机网转载），值得贴在班组看板上。",
+            "换油后开车前的规范动作链：钢领板升到最高位、机台两侧用布遮挡、空车20 min或20~30 min后停车揩清钢领板/龙筋/锭座（两种口径并列，以本厂工艺为准）、再带纱开车。把换油记录与检出记录放在同一张表，才能把哪批纱出问题与哪天哪台机换过油对起来。",
+            "检出方法分一线快检与客观方法：固定光照目视退绕、手感黏腻、白纸压印用于初筛；AATCC Test Method 118-2013拒油测试与紫外荧光示踪出自化纤DTY经验，棉纱须以本厂标准验证，紫外法依赖油含示踪剂（厂商经验，以实测为准）。",
+            "检出即隔离：隔离、评估、追源、整改四步闭环，最容易被跳过的是隔离。追源按锭位、班次、时间段锁定范围，把问题从整个车间缩小到某台机的某几锭。集体落纱长车因锭位密集更需要记录支撑。",
+            "常见问题：个别锭位油污怎么查（先隔离再看密封与记录）；换油后多久能开车（先升板遮挡再空车揩清）；三类机制怎么区分（看范围、时机、位置）；现场怎么快速检出；集体落纱为何易出再生性油污纱；靠多揩能否根治（不能，设备只减少操作不稳定，不承诺零油污）。",
+            "把有没有油污纱当成换油质量的验收指标：油污纱是结果不是原因，锭子油污染可溯源，检出—隔离—追源—整改的闭环才是答案。锭子清洗加油机在这条链里是被倒推出的解决方案环节，把它的作业规范做扎实，油污纱才会真正减少。需要作业卡模板或配置咨询可发邮件至548827878@qq.com。",
+        ],
+        "refs": [
+            "中国纺织报. \"如何排除锭子常见问题?\" ctn1986.com, https://www.ctn1986.com/index.php?c=content&a=show&id=9023.",
+            "中国纺织报. \"做高性能锭子专家.\" ctn1986.com, https://ctn1986.com/index.php?c=content&a=show&id=24152.",
+            "中国纺织报. \"如何延长锭子的寿命.\" ctn1986.com, https://www.ctn1986.com/index.php?c=content&a=show&id=11480.",
+            "纺机网（转载自中国棉纺织行业协会）. \"锭子的16种不规范操作，你有犯过吗?\" ttmn.com, http://www.ttmn.com/news/details/990202.",
+            "恒昌机械. \"加捻机油污纱怎么防.\" hengchang8.com, http://www.hengchang8.com/119.html.",
+            "绸都网/纺织内参. \"正确认识各种纱疵.\" 168tex.com, https://yjy.168tex.com/2020-03-23/1052113.html.",
+            "振逸化纤. \"DTY常见疵点：油污、毛羽、色差及其识别方法.\" bychemicalfiber.com, https://cn.bychemicalfiber.com/news/industry-news/common-dty-defects-oil-stains-fuzz-color-variation-and-how.html.",
+            "r528.com. \"AU521F 型锭子清洗加油机产品详情.\" r528.com, https://r528.com/product.html.",
+        ],
+    },
 ]
 
 def article_html(a, index, total):
@@ -454,7 +495,7 @@ def article_html(a, index, total):
            prev_html=prev_html, next_html=next_html, related_html=related_html)
 
 # 手工丰富版文章（含 FAQ/HowTo JSON-LD、参数表、MLA 引用等），脚本跳过不重新生成
-RICH_SLUGS = {"jinshaji-jingzi-qinxi-baoyang-quanliucheng", "au521f-dingzi-qingxi-jiayouji-shiyong-fangfa", "dingzi-qingxi-jiayouji-jiage-chengben", "dingzi-qingxi-jiayouji-leixing-duibi", "zangyou-mosun-dingzi-shouming", "jiti-changche-dingzi-qingxi-jiayouji-zuoye-peizhi", "jijie-baoyang-dingzi-qingxi-jiayouji-quannian", "chaoshengbo-jixie-qingxi-jishu-luxian-duibi"}
+RICH_SLUGS = {"jinshaji-jingzi-qinxi-baoyang-quanliucheng", "au521f-dingzi-qingxi-jiayouji-shiyong-fangfa", "dingzi-qingxi-jiayouji-jiage-chengben", "dingzi-qingxi-jiayouji-leixing-duibi", "zangyou-mosun-dingzi-shouming", "jiti-changche-dingzi-qingxi-jiayouji-zuoye-peizhi", "jijie-baoyang-dingzi-qingxi-jiayouji-quannian", "chaoshengbo-jixie-qingxi-jishu-luxian-duibi", "youwusha-dingzi-qingxi-jiayouji-zhiliang-kongzhi"}
 for i, a in enumerate(ARTICLES):
     if a["slug"] in RICH_SLUGS:
         print("skipped (rich version):", a["slug"])
