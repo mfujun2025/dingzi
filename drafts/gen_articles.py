@@ -380,6 +380,34 @@ ARTICLES = [
             "r528.com. \"AU521F 型锭子清洗加油机产品详情.\" r528.com, https://r528.com/product.html.",
         ],
     },
+    {
+        "slug": "dingzi-qingxi-jiayouji-nenghao-dianfei",
+        "title": "细纱车间电费账怎么算？从单锭约 7W 功耗到吨纱电耗，讲清锭子清洗加油机的节能边界与测算框架（2026 版·含 FAQ）",
+        "desc": "电能/电费维度：从单锭约 7W 讲到吨纱电耗，辨析三种占比口径，拆油粘度/油位/清洁度与功耗的关系，给出四步测算框架，并讲清锭子清洗加油机作为维护工具的节能边界。",
+        "h2": ["一、先把电费这个主语立住：细纱车间为什么是节能主战场", "二、单锭约 7W 到底指什么：从传到锭子的能量读懂能耗构成", "三、拆开锭子耗电：哪些与油有关，哪些与清洗加油机无关", "四、油品粘度与功耗：能说什么，不能说什么", "五、油位、油质清洁度与该做没做到：维护侧真正可控的变量", "六、把设备放回边界：锭子清洗加油机在节能链里到底做什么", "七、从单锭到吨纱：锭子清洗加油机场景下的可复用测算框架（非精确值）", "八、车间落地：把节电变成可复核的维护动作与记录", "九、常见问题 FAQ", "十、结语：节能是维护的副产品，不是设备承诺"],
+        "body": [
+            "月底拿到电费单，很多人第一眼看的是细纱那一行，它通常是整张单子上最重的几笔。把这张单子往回倒推，拆到机台、拆到一根锭子上，问题就变成一个很小却少有人回答的数字：一只锭子究竟耗几瓦电？这几瓦里，又有多少是靠把清洗换油做到位能碰得到的？",
+            "细纱车间的电费账，要用吨纱电耗（kWh/t）这个结果指标来串，而不是拿设备铭牌功率或某个单锭 7W 下结论；锭子清洗加油机作为维护工具，只能把润滑、油位、清洁度这些维护做到位，减少本可避免的摩擦与供油不足，它不改锭子结构、不换油品配方，也不承诺一个百分比的节电。",
+            "行业转载资料给出三个分母不同的数字：细纱装机占纺纱厂总装机 60% 以上、细纱动力占全厂 60～70%、锭子占细纱机耗能约 40%。分母分别是总装机、全厂动力、细纱机耗能，禁止相加互换。中国纺织报指出，动力从电机传到锭子使其旋转消耗的能量约占总能量 30%，单锭一般为 7W——这是传到锭子使其旋转那部分，不是整机单锭功率，也不能用 7÷0.3 反推实测值。",
+            "耗电构成分三层：卷装与空气阻力、卷绕与传动摩擦、空锭与附属损耗。与油有关的主要是第二层的轴承摩擦、阻尼损耗、油膜刚度；锭盘直径、杆盘自重、纱管与锭带属结构因素，锭子清洗加油机不改造。中国纺织报把降低锭子油粘度列为降耗措施之一，原则是满足润滑前提下粘度偏低阻力小。",
+            "约 2% 是知网《3 号节能锭子油的研制和应用》更换油品配方的试验结果（大连、金州纺织厂），约 15% 是公开百科词条整理的换用新型高速锭子效果——两者都是别人的成果，与锭子清洗加油机无关，只作润滑侧、结构侧有节能空间的背景。厂商公开的 40℃ 9.0～12.0 cSt、VI≥95、色度≤1.5 属厂商公开数据，以本厂油样实测为准，不是行业标准。",
+            "维护侧真正可控的变量是油位、清洁度、挥发流失与加油及时性。锭子油在锭子内腔有压力循环，顺锭杆挥发流失会造成供油不足；改进迷宫路线与轴承结构后油耗降为原来的 1/3，这是结构改进不是设备效果。杆盘错配寿命下降 2/3 属寿命账，本文只谈与电耗的关联。锭子清洗加油机承担的是不分离杆盘锭座清洗换油、沉底脏油清除、定量补油的执行环节——结构是允许的条件，设备是工具，两者要分开。",
+            "四步测算框架（示意，非实测）：①抄表取样得期间用电量 E；②产量归集算吨纱电耗 e=E÷Q；③可归因份额把 E 拆成空调除尘/电机传动/锭子相关/其他；④A/B 验证在同品种同锭速下比较 e₁ 与 e₀。禁区：不用 7W×锭数冒充整机功率，不把约 2% 与约 15% 写进设备节电率，不写无本厂依据的每万锭年省电数字，不承诺回收期。",
+            "车间落地靠角色分工：设备主任看吨纱电耗趋势，能源管理管分表电量与单位产量电耗，电工核分表口径与电流差异，保全工长记换油完整率与异常锭位。关键是让换油记录与抄表台账在时间轴上对齐，否则 A/B 对比无从谈起。集体落纱长车作业组织与季节温差只给回链，不展开。",
+            "常见问题：锭子清洗加油机本身不省电，只是把维护做到位减少本可避免浪费；单锭约 7W 不能直接换算吨纱电耗；油粘度不是越低越好；油位不是越多越好；电费高先抄表分层定位再谈先后；换油约 2%、换锭子约 15% 都算不到清洗加油机头上。",
+            "三句话结论：口径分清（60% 以上、60～70%、约 40%、约 30% 分母不同）、框架自测（用本厂电表除以合格产量走四步法）、边界说透（锭子清洗加油机是维护工具，不改结构、不换配方、不承诺节电率）。下一步先补齐电耗基线与维护记录两本账，需要测算模板可发邮件至 548827878@qq.com。节能是维护做到位之后的副产品，不是任何一台设备能写进承诺的指标。",
+        ],
+        "refs": [
+            "中国纺织报. 《如何实现锭子高速高效化》. 纺织中国在线, https://ctn1986.com/index.php?c=content&a=show&id=24780.",
+            "曹秀成, 张昊. 《棉纺锭子在细纱高速化、自动化变革中的应用》. 中国纱线网, 同花顺转载, https://m.10jqka.com.cn/20260506/c676485746.shtml.",
+            "薛克俭. 《3 号节能锭子油的研制和应用》. 1987, https://cpfd.cnki.com.cn/Article/CPFDTOTAL-SOAS198709002022.htm.",
+            "万成林等. 《FS 纺纱锭子油的研究》. 东华大学学报, 1992, https://dhdz.cbpt.cnki.net/portal/journal/portal/client/paper/58a7f56640b5bfff909fe23b51ebfc1a.",
+            "BG Petro Chemicals. 《锭子油》. 产品页, https://bgpetrochem.com/zh/products/spindle-oil.",
+            "中国纺织品网. 《如何实现锭子高速高效化》（来源：中国纺织报）, https://www.tex.org.cn/school/fangzhijishu/2/5679.html.",
+            "百度百科. 《锭子》, https://baike.baidu.com/item/%E7%BA%B1%E9%94%AD.",
+            "纺织服装周刊. 《纺织行业应用节能新技术降低电耗》. 纺织贸促网转载, http://ccpittex-inter.com.cn/fzzx/gnzx_new/48797.html.",
+        ],
+    },
 ]
 
 def article_html(a, index, total):
@@ -495,7 +523,7 @@ def article_html(a, index, total):
            prev_html=prev_html, next_html=next_html, related_html=related_html)
 
 # 手工丰富版文章（含 FAQ/HowTo JSON-LD、参数表、MLA 引用等），脚本跳过不重新生成
-RICH_SLUGS = {"jinshaji-jingzi-qinxi-baoyang-quanliucheng", "au521f-dingzi-qingxi-jiayouji-shiyong-fangfa", "dingzi-qingxi-jiayouji-jiage-chengben", "dingzi-qingxi-jiayouji-leixing-duibi", "zangyou-mosun-dingzi-shouming", "jiti-changche-dingzi-qingxi-jiayouji-zuoye-peizhi", "jijie-baoyang-dingzi-qingxi-jiayouji-quannian", "chaoshengbo-jixie-qingxi-jishu-luxian-duibi", "youwusha-dingzi-qingxi-jiayouji-zhiliang-kongzhi"}
+RICH_SLUGS = {"jinshaji-jingzi-qinxi-baoyang-quanliucheng", "au521f-dingzi-qingxi-jiayouji-shiyong-fangfa", "dingzi-qingxi-jiayouji-jiage-chengben", "dingzi-qingxi-jiayouji-leixing-duibi", "zangyou-mosun-dingzi-shouming", "jiti-changche-dingzi-qingxi-jiayouji-zuoye-peizhi", "jijie-baoyang-dingzi-qingxi-jiayouji-quannian", "chaoshengbo-jixie-qingxi-jishu-luxian-duibi", "youwusha-dingzi-qingxi-jiayouji-zhiliang-kongzhi", "dingzi-qingxi-jiayouji-nenghao-dianfei"}
 for i, a in enumerate(ARTICLES):
     if a["slug"] in RICH_SLUGS:
         print("skipped (rich version):", a["slug"])
