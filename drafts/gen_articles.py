@@ -480,6 +480,24 @@ ARTICLES = [
         "body": "见 drafts/dingzi-qingxi-jiayouji-shengchan-jiepai-xietong-2026-12-31.md",
         "refs": ["陈文利.《调整细纱机的揩车维修方式，提高纺纱经济效益》.中国纱线网, 2017. https://img.chinayarn.com/47-20171017102158.pdf", "江苏省纺织工程学会.《友联装备：以科技创新推动毛纺产业智能化转型和升级》.江苏省纺织工程学会, 2020. http://jstes.com/bzjj/detail.aspx?id=233", "立达（Rieter）.《分秒必争：落纱装置的计划性维保可保障生产效率》.立达（Rieter）, 2023. https://www.rieter.com/zh/media/media-releases/newsdetail/every-second-counts-planned-doffer-maintenance-protects-productivity-zh", "《纺纱厂细纱设备维护作业指导书》.中国纱线网, 2014. https://img.chinayarn.com/11-20141031194110.pdf", "《细纱挡车工时间分配及单价因素》.中国纱线网, 2014. https://img.chinayarn.com/11-201431784724.pdf", "《用好TMP管理 使设备性能最优》.中国纺织报, 2019. https://www.ctn1986.com/index.php?c=content&a=show&id=8655"]
     },
+    {
+        "slug": "xinzhui-fangxiuyou-shouci-jiayou-toucan-chushihua",
+        "title": "新锭子防锈油清洗与首次加油指南｜锭子清洗加油机投产初始化手册",
+        "desc": "新锭子出厂涂防锈油，上车前必须先用煤油清洗。详解锭子首次加油量与油位标准、磨合期换油两套口径，附12项投产初始化清单。锭子清洗加油机助您把初始化第一步做对。",
+        "h2": ["一、防锈油：新锭子身上那层\"保护衣\"到底是什么", "二、新锭子到厂验收与开箱检查", "三、上车前清洗规范：洗什么、用什么洗、怎么放", "四、首次加油：初始化参数一次做对", "五、磨合期跑合与换油时间表", "六、投产初始化管理清单：锭子清洗加油机配套的 12 项 Checklist", "七、磨合期异常信号：前 30 天盯什么", "八、锭子清洗加油机在投产初始化中的角色", "九、新锭子上车的常见误区：锭子清洗加油机视角的规范对照", "十、结语与行动建议", "常见问题解答（FAQ）"],
+        "body": "见 drafts/xinzhui-fangxiuyou-shouci-jiayou-toucan-chushihua-2027-01-01.md",
+        "refs": [            "李学成.《锭子的使用与维护保养》.纺织器材, 2007(4). https://img.chinayarn.com/116-2007329151948.pdf",
+            "《杜绝不规范操作, 做好锭子的维护保养!》.168tex 纺织网, 2021-02-25. http://www.168tex.com/2021-02-25/1099883.html",
+            "《略谈锭子的维护保养》.纺织器材, 2024(2). https://www.toutiao.com/a7375061839900443173",
+            "《细纱锭子润滑知多少?》.河南二纺机技术专栏（转载自中国纱线网）. https://en.avic-zhrb.com/news/knowledgePage/4217",
+            "《细纱高速平顶锭子和普通锥尖锭子使用中的注意问题》.经纬系锭子技术资料（peixingtm）. http://peixingtm.com/news/?2_24.html",
+            "《纺纱锭子高速度、长寿命, 这些工作要做好》.伟格有色网. https://www.wgys.cn/userzczsshow.php?titleid=3163",
+            "《棉纺环锭细纱锭子 FZ/T 92023-2017》.全国标准信息公共服务平台. https://std.samr.gov.cn/hb/search/stdHBDetailed?id=8B1827F24933BB19E05397BE0A0AB44A",
+            "《FZ/T 92023-2017 棉纺环锭细纱锭子（标准摘要）》.Antpedia 标准库. https://www.antpedia.com/standard/1361468880-10.html",
+            "《当润滑油混入其它油液后的变化》.统一润滑油, 2021. https://www.tongyioil.com/html/202108/a4860.htm",
+            "《Unlock Peak Performance: Why Clean Surfaces Matter for Krytox Lubricants》.Chemours Krytox 技术白皮书（PDF）. https://www.krytox.com/en/-/media/files/krytox/krytox-cleaning-process_final.pdf",
+            "《锭子的16种不规范操作（转载）》.纺机网 ttmn. http://www.ttmn.com/news/details/996032"]
+    },
 ]
 
 def article_html(a, index, total):
@@ -595,7 +613,7 @@ def article_html(a, index, total):
            prev_html=prev_html, next_html=next_html, related_html=related_html)
 
 # 手工丰富版文章（含 FAQ/HowTo JSON-LD、参数表、MLA 引用等），脚本跳过不重新生成
-RICH_SLUGS = {"dingzi-qingxi-jiayouji-shengchan-jiepai-xietong","dingzi-qingxi-jiayouji-caozuogong-zhiye-jiankang-renji-gongxiao", "dingzi-qingxi-jiayouji-youzhi-jiance-an-zhi-huanyou-juece", "dingzi-yixiang-pandian-xiu-huan-juece", "dingzi-qingxi-jiayouji-kanban-dinge-laodongliang-guanli", "dingzi-qingxi-jiayouji-yanshou-biaozhun-banzu-peixun", "dingzi-qingxi-jiayouji-huanyou-tingji-chuangkou-channeng-huifu", "dingzi-qingxi-jiayouji-huanbao-anquan-feiyoutuishou", "dingzi-xinghao-qiangguan-pipei-au521f", "jinshaji-jingzi-qinxi-baoyang-quanliucheng", "au521f-dingzi-qingxi-jiayouji-shiyong-fangfa", "dingzi-qingxi-jiayouji-jiage-chengben", "dingzi-qingxi-jiayouji-leixing-duibi", "zangyou-mosun-dingzi-shouming", "jiti-changche-dingzi-qingxi-jiayouji-zuoye-peizhi", "jijie-baoyang-dingzi-qingxi-jiayouji-quannian", "chaoshengbo-jixie-qingxi-jishu-luxian-duibi", "youwusha-dingzi-qingxi-jiayouji-zhiliang-kongzhi", "dingzi-qingxi-jiayouji-nenghao-dianfei"}
+RICH_SLUGS = {"xinzhui-fangxiuyou-shouci-jiayou-toucan-chushihua", "dingzi-qingxi-jiayouji-shengchan-jiepai-xietong","dingzi-qingxi-jiayouji-caozuogong-zhiye-jiankang-renji-gongxiao", "dingzi-qingxi-jiayouji-youzhi-jiance-an-zhi-huanyou-juece", "dingzi-yixiang-pandian-xiu-huan-juece", "dingzi-qingxi-jiayouji-kanban-dinge-laodongliang-guanli", "dingzi-qingxi-jiayouji-yanshou-biaozhun-banzu-peixun", "dingzi-qingxi-jiayouji-huanyou-tingji-chuangkou-channeng-huifu", "dingzi-qingxi-jiayouji-huanbao-anquan-feiyoutuishou", "dingzi-xinghao-qiangguan-pipei-au521f", "jinshaji-jingzi-qinxi-baoyang-quanliucheng", "au521f-dingzi-qingxi-jiayouji-shiyong-fangfa", "dingzi-qingxi-jiayouji-jiage-chengben", "dingzi-qingxi-jiayouji-leixing-duibi", "zangyou-mosun-dingzi-shouming", "jiti-changche-dingzi-qingxi-jiayouji-zuoye-peizhi", "jijie-baoyang-dingzi-qingxi-jiayouji-quannian", "chaoshengbo-jixie-qingxi-jishu-luxian-duibi", "youwusha-dingzi-qingxi-jiayouji-zhiliang-kongzhi", "dingzi-qingxi-jiayouji-nenghao-dianfei"}
 for i, a in enumerate(ARTICLES):
     if a["slug"] in RICH_SLUGS:
         print("skipped (rich version):", a["slug"])

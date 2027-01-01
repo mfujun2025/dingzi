@@ -150,4 +150,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://r528.com/articles/xinzhui-fangxiuyou-shouci-jiayou-toucan-chushihua.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
