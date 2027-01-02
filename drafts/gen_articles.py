@@ -561,7 +561,7 @@ def article_html(a, index, total):
         "datePublished": "2026-10-26",
         "dateModified": "2026-10-26",
         "author": {"@type": "Organization", "name": "AU521F 型锭子清洗加油机销售中心"},
-        "mainEntityOfPage": "https://mfujun2025.github.io/dingzi/articles/%s.html" % a["slug"],
+        "mainEntityOfPage": "https://r528.com/articles/%s.html" % a["slug"],
     }, ensure_ascii=False)
 
     return """<!DOCTYPE html>
@@ -572,7 +572,7 @@ def article_html(a, index, total):
 <title>{title} - 锭子清洗加油机资讯</title>
 <meta name="description" content="{desc}">
 <meta name="keywords" content="锭子清洗加油机,AU521F,锭子加油机,细纱机锭子保养,纺织辅机">
-<link rel="canonical" href="https://mfujun2025.github.io/dingzi/articles/{slug}.html">
+<link rel="canonical" href="https://r528.com/articles/{slug}.html">
 <script type="application/ld+json">
 {ldjson}
 </script>
