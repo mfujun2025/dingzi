@@ -498,6 +498,33 @@ ARTICLES = [
             "《Unlock Peak Performance: Why Clean Surfaces Matter for Krytox Lubricants》.Chemours Krytox 技术白皮书（PDF）. https://www.krytox.com/en/-/media/files/krytox/krytox-cleaning-process_final.pdf",
             "《锭子的16种不规范操作（转载）》.纺机网 ttmn. http://www.ttmn.com/news/details/996032"]
     },
+    {
+        "slug": "dingzi-qingxi-jiayouji-shaxian-pinzhong-gongyi-celue",
+        "title": "纱线品种与工艺怎么定锭子清洗加油机保养策略？换油周期全解",
+        "desc": "纺纯棉粗支与化纤细支、高锭速时污染负荷不同。依据棉蜡、化纤油剂、纱支与锭速资料，讲清品种如何决定锭子清洗加油机的周期、油品与改纺切换，附对照表与FAQ，欢迎咨询。",
+        "h2": ["一、为什么换品种之后，锭子保养不能照搬老周期", "二、纤维种类决定「脏什么」：棉蜡、糖分、短绒 vs 化纤油剂", "三、从纱条通道到锭座内腔：飞花与回丝的侵入路径", "四、纱支与纺纱型式：同厂实测数据的反直觉启示", "五、锭速与锭子清洗加油机的换油周期：唯一有公开分档表的硬变量", "六、油品与粘度：跟转速和间隙走，不跟纤维随意换号", "七、改纺换品种：锭子清洗加油机怎么嵌进品种切换流程", "八、按品种分档的策略框架与「品种—锭子保养台账」", "九、AU521F 锭子清洗加油机在品种切换中的落地价值", "十、常见问题解答（FAQ）"],
+        "body": "见 drafts/dingzi-qingxi-jiayouji-shaxian-pinzhong-gongyi-celue-2027-01-02.md",
+        "refs": [            "李学成. \"锭子的使用与维护保养.\" 《纺织器材》, 2007(4). 中国纱线网 PDF. https://img.chinayarn.com/116-2007329151948.pdf",
+            "陈文利. \"调整细纱机的揩车维修方式，提高纺纱经济效益.\" 首届中国纱线质量峰会论文集. 中国纱线网 PDF. https://img.chinayarn.com/47-20171017102158.pdf",
+            "\"调整细纱机揩车方式，提高综合效益.\" 《中国纺织报》（纺织中国在线）, 2019-03-01. https://ctn1986.com/index.php?a=show&c=content&id=84247",
+            "\"如何实现锭子高速高效化.\" 《中国纺织报》（纺织中国在线）, 2015-01-29. https://ctn1986.com/index.php?c=content&a=show&id=24780",
+            "\"细纱锭子润滑知多少?\" 河南二纺机技术专栏. https://en.avic-zhrb.com/news/knowledgePage/4217",
+            "\"Mobil Velocite™ Oil Numbered Series（美孚维萝斯数字系列）.\" ExxonMobil 中国官网. https://www.mobil.com.cn/zh-cn/industrial/lubricants/product-series/product-series/mobil-velocite-oil-no-series",
+            "\"如何使用 BS 系列纺织涂料.\" 中国棉纺织技术信息网，纺机网转载, 2008-05-08. http://ttmn.com/article/articleshow.asp?id=67580&type=",
+            "\"油剂体系差异对涤纶短纤下游加工的多重影响.\" 博韬合纤. http://www.btfiber.cn/NewsInfo-1235.html",
+            "\"技术｜如何减少突发性纱疵?\" 今日头条. https://www.toutiao.com/article/7252119501003850297",
+            "刘梅城, 杜贤武. \"关于细纱卷装技术的研讨.\" 《山东纺织科技》, 2002(5). 中国纱线网 PDF. https://img.chinayarn.com/3676-2014102594531.pdf",
+            "\"纱线毛羽与捻度不匀产生原因及控制措施.\" 中国纱线网 PDF. https://img.chinayarn.com/11-20141213112313.pdf",
+            "\"细纱车间操作指导书.\" 中国纱线网 PDF. https://img.chinayarn.com/11-201372120808.pdf",
+            "\"技术｜多品种生产管理对横档、色差的防控（上）.\" 今日头条. https://www.toutiao.com/article/7348310498960835083",
+            "\"如何延长锭子的寿命.\" 《中国纺织报》（纺织中国在线）. https://www.ctn1986.com/index.php?c=content&a=show&id=11480",
+            "\"河南永安纺织张雅东：河南二纺机的锭子使用 6 年没损坏.\" 《中国纺织报》（纺织中国在线）. https://ctn1986.com/index.php?c=content&a=show&id=79659",
+            "\"纺纱锭子高速度、长寿命，这些工作要做好.\" 伟格有色网. https://www.wgys.cn/userzczsshow.php?titleid=3163",
+            "\"如何让棉纺环锭细纱机实现高速的再探讨.\" 《中国纺织报》（纺织中国在线）. https://ctn1986.com/index.php?a=show&c=content&id=81733",
+            "\"FA506 环锭细纱机技术参数.\" 山东同大集团，纺织网. https://www.texnet.com.cn//trade/sell/detail--18348900.html",
+            "\"环锭细纱机 G 38 技术规格.\" Rieter 立达中国官网. https://www.rieter.com/zh/产品/系统/环锭纺/环锭细纱机g-38",
+            "\"国产细纱长车改造紧密纺及提高集体落纱效率使用体会.\" 中国纱线网 PDF. https://img.chinayarn.com/24491-2017928161559.pdf"]
+    },
 ]
 
 def article_html(a, index, total):
@@ -622,7 +649,7 @@ s.parentNode.insertBefore(hm, s);
            prev_html=prev_html, next_html=next_html, related_html=related_html)
 
 # 手工丰富版文章（含 FAQ/HowTo JSON-LD、参数表、MLA 引用等），脚本跳过不重新生成
-RICH_SLUGS = {"xinzhui-fangxiuyou-shouci-jiayou-toucan-chushihua", "dingzi-qingxi-jiayouji-shengchan-jiepai-xietong","dingzi-qingxi-jiayouji-caozuogong-zhiye-jiankang-renji-gongxiao", "dingzi-qingxi-jiayouji-youzhi-jiance-an-zhi-huanyou-juece", "dingzi-yixiang-pandian-xiu-huan-juece", "dingzi-qingxi-jiayouji-kanban-dinge-laodongliang-guanli", "dingzi-qingxi-jiayouji-yanshou-biaozhun-banzu-peixun", "dingzi-qingxi-jiayouji-huanyou-tingji-chuangkou-channeng-huifu", "dingzi-qingxi-jiayouji-huanbao-anquan-feiyoutuishou", "dingzi-xinghao-qiangguan-pipei-au521f", "jinshaji-jingzi-qinxi-baoyang-quanliucheng", "au521f-dingzi-qingxi-jiayouji-shiyong-fangfa", "dingzi-qingxi-jiayouji-jiage-chengben", "dingzi-qingxi-jiayouji-leixing-duibi", "zangyou-mosun-dingzi-shouming", "jiti-changche-dingzi-qingxi-jiayouji-zuoye-peizhi", "jijie-baoyang-dingzi-qingxi-jiayouji-quannian", "chaoshengbo-jixie-qingxi-jishu-luxian-duibi", "youwusha-dingzi-qingxi-jiayouji-zhiliang-kongzhi", "dingzi-qingxi-jiayouji-nenghao-dianfei"}
+RICH_SLUGS = {"dingzi-qingxi-jiayouji-shaxian-pinzhong-gongyi-celue", "xinzhui-fangxiuyou-shouci-jiayou-toucan-chushihua", "dingzi-qingxi-jiayouji-shengchan-jiepai-xietong","dingzi-qingxi-jiayouji-caozuogong-zhiye-jiankang-renji-gongxiao", "dingzi-qingxi-jiayouji-youzhi-jiance-an-zhi-huanyou-juece", "dingzi-yixiang-pandian-xiu-huan-juece", "dingzi-qingxi-jiayouji-kanban-dinge-laodongliang-guanli", "dingzi-qingxi-jiayouji-yanshou-biaozhun-banzu-peixun", "dingzi-qingxi-jiayouji-huanyou-tingji-chuangkou-channeng-huifu", "dingzi-qingxi-jiayouji-huanbao-anquan-feiyoutuishou", "dingzi-xinghao-qiangguan-pipei-au521f", "jinshaji-jingzi-qinxi-baoyang-quanliucheng", "au521f-dingzi-qingxi-jiayouji-shiyong-fangfa", "dingzi-qingxi-jiayouji-jiage-chengben", "dingzi-qingxi-jiayouji-leixing-duibi", "zangyou-mosun-dingzi-shouming", "jiti-changche-dingzi-qingxi-jiayouji-zuoye-peizhi", "jijie-baoyang-dingzi-qingxi-jiayouji-quannian", "chaoshengbo-jixie-qingxi-jishu-luxian-duibi", "youwusha-dingzi-qingxi-jiayouji-zhiliang-kongzhi", "dingzi-qingxi-jiayouji-nenghao-dianfei"}
 for i, a in enumerate(ARTICLES):
     if a["slug"] in RICH_SLUGS:
         print("skipped (rich version):", a["slug"])
